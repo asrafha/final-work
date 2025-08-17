@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ספר טלפונים</title>
+  <link rel="stylesheet" href="./css.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="page-container">
+  <header id="header">
+    <h1 id="pbheader">ספר טלפונים</h1>
+    <nav id="headernav">
+      <a href="#aboutus" class="nava">אודות</a>
+    </nav>
+  </header>
+
+  <main id="pbmain">
+    <div id="mainDiv">
+      <section>
+        <p class="list-title-enhanced">
+          <i class="fas fa-address-book"></i> רשימת אנשי קשר
+        </p>
+
+        <ul id="ListOfPoule">
+          <li>
+            <strong>שם:</strong> דני כהן |
+            <strong>טלפון:</strong> 050-1234567
+            <button class="showDetails">Show Details</button>
+            <button class="deleteDetels">Delete</button>
+            <button class="changeDetails">Edit</button>
+            <div class="hiddenDetails" style="display: none;" data-name="דני כהן" data-phone="050-1234567"
+              data-email="dani@example.com" data-address="תל אביב, ישראל" data-age="32">
+              <p><strong>אימייל:</strong> dani@example.com</p>
+              <p><strong>כתובת:</strong> תל אביב, ישראל</p>
+              <p><strong>גיל:</strong> 32</p>
+            </div>
+          </li>
+
+          <li>
+            <strong>שם:</strong> לירון חן |
+            <strong>טלפון:</strong> 052-7654321
+            <button class="showDetails">Show Details</button>
+            <button class="deleteDetels">Delete</button>
+            <button class="changeDetails">Edit</button>
+            <div class="hiddenDetails" style="display: none;" data-name="לירון חן" data-phone="052-7654321"
+              data-email="lironh@example.com" data-address="חיפה, ישראל" data-age="28">
+              <p><strong>אימייל:</strong> lironh@example.com</p>
+              <p><strong>כתובת:</strong> חיפה, ישראל</p>
+              <p><strong>גיל:</strong> 28</p>
+            </div>
+          </li>
+
+          <li>
+            <strong>שם:</strong> אמיר לוי |
+            <strong>טלפון:</strong> 054-9876543
+            <button class="showDetails">Show Details</button>
+            <button class="deleteDetels">Delete</button>
+            <button class="changeDetails">Edit</button>
+            <div class="hiddenDetails" style="display: none;" data-name="אמיר לוי" data-phone="054-9876543"
+              data-email="amir@example.com" data-address="ירושלים, ישראל" data-age="41">
+              <p><strong>אימייל:</strong> amir@example.com</p>
+              <p><strong>כתובת:</strong> ירושלים, ישראל</p>
+              <p><strong>גיל:</strong> 41</p>
+            </div>
+          </li>
+
+          <li>
+            <strong>שם:</strong> שירה בן חיים |
+            <strong>טלפון:</strong> 053-1122334
+            <button class="showDetails">Show Details</button>
+            <button class="deleteDetels">Delete</button>
+            <button class="changeDetails">Edit</button>
+            <div class="hiddenDetails" style="display: none;" data-name="שירה בן חיים" data-phone="053-1122334"
+              data-email="shira@example.com" data-address="נתניה, ישראל" data-age="35">
+              <p><strong>אימייל:</strong> shira@example.com</p>
+              <p><strong>כתובת:</strong> נתניה, ישראל</p>
+              <p><strong>גיל:</strong> 35</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <div id="buttonContainer">
+        <input type="button" id="addName" value="➕ הוסף איש קשר">
+        <input type="button" id="delName" value="🗑️ מחק את כל הרשימה">
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>פרויקט JavaScript</p>
+    <p>טכניון 2025</p>
+    <p>חיים אשרף</p>
+  </footer>
+
+  <script src="./js.js"></script>
+</body>
+
+</html>
