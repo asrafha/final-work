@@ -47,6 +47,7 @@ modal.innerHTML = `
   ">סגור</button>
 `;
 
+// *** הוספת האלמנטים ל־body - קריטי! ***
 document.body.appendChild(overlay);
 document.body.appendChild(modal);
 
@@ -77,7 +78,7 @@ function createContactItem(name, phone, email = '', address = '', age = '') {
     <strong>שם:</strong> ${name} |
     <strong>טלפון:</strong> ${phone}
     <button class="showDetails">Show Details</button>
-    <button class="deleteDetels">Delete</button>
+    <button class="deleteDetails">Delete</button>
     <button class="changeDetails">Edit</button>
     <div class="hiddenDetails" style="display:none;" 
       data-name="${name}" 
@@ -97,7 +98,7 @@ function createContactItem(name, phone, email = '', address = '', age = '') {
 
 function addListenersToLi(li) {
   const showBtn = li.querySelector('.showDetails');
-  const deleteBtn = li.querySelector('.deleteDetels');
+  const deleteBtn = li.querySelector('.deleteDetails');
   const changeBtn = li.querySelector('.changeDetails');
 
   showBtn.addEventListener('click', () => {
@@ -149,7 +150,7 @@ function addListenersToLi(li) {
         <strong>שם:</strong> ${newName} |
         <strong>טלפון:</strong> ${newPhone}
         <button class="showDetails">Show Details</button>
-        <button class="deleteDetels">Delete</button>
+        <button class="deleteDetails">Delete</button>
         <button class="changeDetails">Edit</button>
         <div class="hiddenDetails" style="display:none;" 
           data-name="${newName}" 
@@ -171,7 +172,7 @@ function addListenersToLi(li) {
         <strong>שם:</strong> ${hidden.name} |
         <strong>טלפון:</strong> ${hidden.phone}
         <button class="showDetails">Show Details</button>
-        <button class="deleteDetels">Delete</button>
+        <button class="deleteDetails">Delete</button>
         <button class="changeDetails">Edit</button>
         <div class="hiddenDetails" style="display:none;" 
           data-name="${hidden.name}" 
