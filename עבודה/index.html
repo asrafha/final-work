@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ספר טלפונים</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>ספר טלפונים</h1>
+    <h2>כיתה 50/5 טכניון 2025</h2>
+    <h2>עבודת גמר</h2>
+  </header>
+
+  <main>
+
+    
+
+    <div class="buttons">
+      <button id="deleteAll">מחק כל אנשי קשר</button>
+      <button id="addContact">הוספת איש קשר חדש</button>
+    </div>
+
+    <div id="searchContainer">
+      <p>חפש כאן איש קשר:</p>
+      <input type="text" id="search">
+      <button id="searchFull">חפש</button>
+    </div>
+
+    <div id="listOfNumbers">
+      <!-- כאן תופיע רשימת אנשי הקשר -->
+    </div>
+  <div id="formPopup" style="display:none;">
+    <div class="popup-content">
+      <h3>הוספת איש קשר חדש</h3>
+      <label>שם: <input type="text" id="nameInput"></label><br>
+      <label>שם משפחה: <input type="text" id="famalyInput"></label><br>
+      <label>טלפון: <input type="text" id="phoneInput"></label><br>
+      <label>אימייל: <input type="email" id="emailInput"></label><br>
+      <label>כתובת: <input type="text" id="addressInput"></label><br>
+      <label>מידע נוסף: <input type="text" id="infoInput"></label><br>
+      <div class="popup-buttons">
+        <button id="saveBtn">שמור</button>
+        <button id="cancelBtn">ביטול</button>
+      </div>
+    </div>
+  </div>
+
+
+  </main>
+  
+  <footer>
+    <p>@ כל הזכויות שמורות @</p>
+  </footer>
+<script src="./js.js"></script>
+</body>
+
+</html>
